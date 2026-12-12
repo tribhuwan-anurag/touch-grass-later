@@ -1,4 +1,4 @@
-# NeetCode Solutions — @tribhuwan-anurag
+# Neetcooked — @tribhuwan-anurag
 
 > Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions`
 
