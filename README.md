@@ -19,14 +19,6 @@ Tries	0 / 3	🌲 don't ask
 Graphs	0 / 13	🕸️ it's giving spiderweb
 Dynamic Programming	0 / 32	💀 pray for me
 
-(Update this table as I progress. Or don't. I'm not your mom.)
-
-🗂️ Repo Structure
-neetcooked/
-├── arrays-and-hashing/
-├── two-pointers/
-└── README.md   <-- you are here 📍
-
 Each solution file looks like this:
 
 python
